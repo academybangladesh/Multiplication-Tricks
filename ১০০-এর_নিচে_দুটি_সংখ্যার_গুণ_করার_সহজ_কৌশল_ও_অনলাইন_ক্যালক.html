@@ -1,0 +1,2039 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="handbook">
+
+  <!-- SEO Meta Tags -->
+  <title>১০০-এর নিচে দুটি সংখ্যার গুণ করার সহজ কৌশল ও অনলাইন ক্যালকুলেটর | গণিত সহায়িকা</title>
+  <meta name="description" content="১০০-এর নিচে যেকোনো দুটি সংখ্যার দ্রুত ও মুখে মুখে গুণ করার সহজ কৌশল (Base 100 ও Carry নিয়ম), অনলাইন স্টেপ-বাই-স্টেপ ক্যালকুলেটর, ১০টি MCQ কুইজ, ৫০টি অনুশীলনী ও সাধারণ জিজ্ঞাসা। তথ্যসূত্র: Academy Bangladesh।">
+  <meta name="keywords" content="১০০ এর নিচে সংখ্যার গুণ, গুণ করার সহজ কৌশল, দ্রুত গুণ করার নিয়ম, মুখে মুখে গুণ, গণিতের শর্টকাট, অনলাইন গুণ ক্যালকুলেটর, বৈদিক গণিত নিখিলাম সূত্র, Academy Bangladesh">
+  <meta name="author" content="মুক্তাদির শাবাব (Muktadir Shabab) — Academy Bangladesh">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:title" content="১০০-এর নিচে সংখ্যার গুণ করার সহজ কৌশল ও ক্যালকুলেটর">
+  <meta property="og:description" content="১০০ থেকে ঘাটতি বের করে মাত্র কয়েক সেকেন্ডে বড় গুণ করার সহজ কৌশল শিখুন, ক্যালকুলেটরে যাচাই করুন এবং ৫০টি অঙ্ক অনুশীলন করুন।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <meta property="og:site_name" content="Academy Bangladesh — গণিত পাঠশালা">
+
+  <!-- Structured Data (JSON-LD for SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "১০০-এর নিচে সংখ্যার গুণ করার সহজ কৌশল",
+        "description": "১০০-এর নিচে দুটি সংখ্যার গুণ করার সহজ কৌশল, ঘাটতি পদ্ধতি, ক্যারি নিয়ম, উদাহরণ, ক্যালকুলেটর ও অনুশীলনী।",
+        "inLanguage": "bn",
+        "author": {
+          "@type": "Person",
+          "name": "Muktadir Shabab"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Academy Bangladesh"
+        },
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "১০০-এর নিচে সংখ্যার গুণ ক্যালকুলেটর",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "bn",
+        "description": "যেকোনো দুটি সংখ্যা (১–৯৯) লিখে ১০০-এর ঘাটতি পদ্ধতিতে ধাপে ধাপে গুণফল দেখার ইন্টারেক্টিভ ক্যালকুলেটর।"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "১০০-এর নিচে দুটি সংখ্যার গুণ করার সহজ কৌশল কী?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "প্রথমে সংখ্যা দুটি ১০০ থেকে কত কম, তা বের করুন। ঘাটতি দুটি যোগ করে ১০০ থেকে বিয়োগ করুন। এরপর ঘাটতি দুটি গুণ করে শেষ অংশ বের করুন।"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "এই নিয়ম কি ১০০-এর কাছাকাছি সংখ্যার জন্য বেশি কার্যকর?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "হ্যাঁ। সংখ্যা দুটি ১০০-এর কাছাকাছি হলে ঘাটতি ছোট হয়। তাই হিসাব করাও সহজ হয়।"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "শেষ অংশে শূন্য বসাতে হয় কেন?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "শেষ অংশে সবসময় দুটি অঙ্ক রাখতে হয়। যেমন, ১ × ২ = ২ হলে সেটিকে ০২ লিখতে হবে।"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "সংখ্যা দুটি ১০০ থেকে অনেক ছোট হলে কী করতে হবে?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ঘাটতি দুটি গুণ করার পর ফলাফলকে ১০০ দিয়ে ভাগ করুন। ভাগফল প্রথম অংশের সঙ্গে যোগ করুন এবং ভাগশেষকে শেষ দুই অঙ্ক হিসেবে বসান।"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "এই নিয়মে কি ৫৩ × ২২-এর মতো গুণ করা যায়?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "হ্যাঁ। ১০০ থেকে দুটি সংখ্যার ঘাটতি বের করে একই নিয়ম প্রয়োগ করতে হবে। ঘাটতির গুণফল ১০০-এর বেশি হলে অতিরিক্ত অংশ প্রথম অংশের সঙ্গে যোগ করতে হবে।"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "এই কৌশল শেখার সুবিধা কী?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "এই কৌশলে সাধারণ গুণের দীর্ঘ হিসাব ছাড়াই দ্রুত গুণফল বের করা যায়। নিয়মিত অনুশীলন করলে মানসিক গণনার দক্ষতা বাড়ে।"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts: Noto Sans Bengali + Public Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Public+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Handbook Style Tokens */
+      --background: #ffffff;
+      --surface-container-low: #f3f2f1;
+      --surface-container: #e8e7e5;
+      --surface-container-high: #dbdad9;
+
+      /* Ink */
+      --on-surface: #0b0c0c;
+      --on-surface-variant: #505a5f;
+
+      /* Rules */
+      --outline: #0b0c0c;
+      --outline-variant: #b1b4b6;
+
+      /* Accents */
+      --primary: #162e51;
+      --on-primary: #ffffff;
+      --primary-container: #d2e2f1;
+      --on-primary-container: #0c2d4a;
+      --secondary: #4c2c92;
+      --tertiary: #1a569e;
+      --error: #d4351c;
+      --on-error: #ffffff;
+      --error-surface: #fff5f3;
+
+      /* Data series */
+      --data-1: #1a569e;
+      --data-2: #c75a0a;
+      --data-3: #28a197;
+      --data-4: #4c2c92;
+      --data-context: #b1b4b6;
+
+      /* Fonts (Bangla script first per design_foundation.md) */
+      --font-headline: 'Noto Sans Bengali', 'Public Sans', sans-serif;
+      --font-body: 'Noto Sans Bengali', 'Public Sans', sans-serif;
+      --font-label: 'Noto Sans Bengali', 'Public Sans', sans-serif;
+
+      /* Shape */
+      --rounded: 0;
+      --rounded-lg: 0;
+      --rounded-full: 0;
+
+      /* Style effects */
+      --top-index-rule: 6px solid var(--primary);
+      --inset-rule: 5px solid var(--tertiary);
+      --inset-error-rule: 5px solid var(--error);
+      --inset-positive-rule: 5px solid var(--positive);
+      --button-ground: 0 2px 0 #091526;
+      --button-ground-secondary: 0 2px 0 #858686;
+      --focus-yellow: #ffdd00;
+      --focus-ring: 3px solid var(--focus-yellow);
+      --focus-bar: inset 0 0 0 2px var(--on-surface);
+      --focus-underline: 0 -2px var(--focus-yellow), 0 4px var(--on-surface);
+
+      /* Shared tokens */
+      --positive: #00703c;
+      --positive-surface: #eaf6f0;
+      --warning: #9a5b00;
+      --warning-surface: #fff8eb;
+      --focus: var(--focus-yellow);
+
+      /* Type Scale — Narrative */
+      --display-size: clamp(2.125rem, 1.35rem + 2.4vw, 3.25rem);
+      --headline-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.05rem);
+      --subhead-size: clamp(1.1875rem, 1.08rem + 0.5vw, 1.4rem);
+      --body-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --label-size: clamp(0.8125rem, 0.78rem + 0.15vw, 0.875rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1180px;
+      margin: 0 auto;
+      overflow: hidden;
+      align-items: start;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+      margin: 0;
+      letter-spacing: 0;
+      line-height: 1.2;
+    }
+    h1 {
+      font-size: var(--display-size);
+      font-weight: 800;
+      margin-bottom: var(--space-md);
+    }
+    h2 {
+      font-size: var(--headline-size);
+      font-weight: 800;
+      margin-top: var(--space-2xl);
+      margin-bottom: var(--space-md);
+      padding-top: var(--space-lg);
+      border-top: 2px solid var(--on-surface);
+    }
+    h3 {
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      margin-top: var(--space-lg);
+      margin-bottom: var(--space-sm);
+    }
+    p {
+      margin: 0 0 var(--space-md) 0;
+      max-width: 68ch;
+    }
+    ul, ol {
+      margin: 0 0 var(--space-md) 0;
+      padding-left: var(--space-lg);
+      max-width: 68ch;
+    }
+    li {
+      margin-bottom: var(--space-sm);
+    }
+
+    /* Links — Handbook style */
+    a {
+      color: var(--tertiary);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    a:hover {
+      text-decoration-thickness: 3px;
+    }
+    a:visited {
+      color: var(--secondary);
+    }
+    a:focus-visible {
+      outline: none;
+      background: var(--focus-yellow);
+      color: var(--on-surface);
+      text-decoration: none;
+      box-shadow: var(--focus-underline);
+    }
+
+    /* Top Index Rule (Treatment 1) */
+    .top-band {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: var(--space-lg) var(--space-lg) 0 var(--space-lg);
+    }
+    .index-header {
+      border-top: var(--top-index-rule);
+      border-bottom: 1px solid var(--on-surface);
+      padding: var(--space-sm) 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .index-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-md);
+      color: var(--on-surface-variant);
+      font-weight: 500;
+    }
+    .status-tag {
+      display: inline-block;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      font-weight: 700;
+      font-size: var(--label-size);
+      border-radius: var(--rounded);
+    }
+
+    /* Quick Jump Nav Bar */
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding: var(--space-md) 0;
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .quick-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      font-weight: 600;
+      font-size: var(--label-size);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+    }
+    .quick-nav a:hover {
+      background: var(--surface-container);
+      border-bottom-color: var(--tertiary);
+    }
+
+    /* Hero Lead */
+    .hero-block {
+      padding-top: var(--space-md);
+      padding-bottom: var(--space-lg);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .hero-lede {
+      font-size: var(--subhead-size);
+      color: var(--on-surface-variant);
+      font-weight: 400;
+      line-height: 1.5;
+      max-width: 65ch;
+      margin-bottom: var(--space-md);
+    }
+    .author-byline {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: center;
+    }
+
+    /* Step Badges (Treatment 1) */
+    .step-list {
+      list-style: none;
+      padding: 0;
+      margin: var(--space-lg) 0;
+      display: grid;
+      gap: var(--space-md);
+    }
+    .step-item {
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: start;
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.9375rem;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step-content strong {
+      display: block;
+      font-weight: 700;
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Inset Callouts (Treatment 2) */
+    .inset {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+      margin: var(--space-lg) 0;
+      max-width: 68ch;
+    }
+    .inset-title {
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      margin-bottom: var(--space-xs);
+      color: var(--on-surface);
+    }
+    .inset p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Key Figures Grid */
+    .key-figures {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+      margin: var(--space-lg) 0;
+    }
+    .figure-panel {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-md);
+    }
+    .figure-label {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-weight: 600;
+      margin-bottom: var(--space-xs);
+    }
+    .figure-val {
+      font-size: var(--headline-size);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.15;
+      margin-bottom: var(--space-xs);
+    }
+    .figure-desc {
+      font-size: var(--label-size);
+      color: var(--on-surface);
+    }
+
+    /* Buttons (Treatment 3) */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 1.2;
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-lg);
+      box-shadow: var(--button-ground);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+    }
+    .button:hover {
+      background: var(--on-primary-container);
+    }
+    .button:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+    .button--secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      box-shadow: var(--button-ground-secondary);
+    }
+    .button--secondary:hover {
+      background: var(--surface-container);
+    }
+    .button--secondary.is-active {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: 0 2px 0 var(--tertiary);
+    }
+    .button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .button:focus-visible,
+    input:focus-visible,
+    summary:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    /* Interactive Calculator */
+    .calc-panel {
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      padding: var(--space-lg);
+      margin: var(--space-lg) 0;
+    }
+    .calc-inputs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: end;
+      margin-bottom: var(--space-md);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      flex: 1 1 160px;
+      max-width: 220px;
+    }
+    .field-group.has-error {
+      border-left: var(--inset-error-rule);
+      padding-left: var(--space-sm);
+    }
+    .field-label {
+      font-weight: 700;
+      font-size: var(--body-size);
+      color: var(--on-surface);
+    }
+    .field-hint {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .field-input {
+      height: 46px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--background);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 1.25rem;
+      font-variant-numeric: tabular-nums;
+      width: 100%;
+    }
+    .calc-error-msg {
+      color: var(--error);
+      font-weight: 700;
+      font-size: var(--label-size);
+      background: var(--background);
+      padding: var(--space-xs) var(--space-sm);
+      border-left: var(--inset-error-rule);
+      margin-bottom: var(--space-md);
+      display: none;
+    }
+    .calc-error-msg.visible {
+      display: block;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .preset-caption {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin-right: var(--space-xs);
+    }
+    .preset-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: var(--label-size);
+    }
+
+    /* Calculator Output Visual */
+    .calc-result-box {
+      background: var(--background);
+      border-top: 2px solid var(--on-surface);
+      border-bottom: 2px solid var(--on-surface);
+      padding: var(--space-lg);
+    }
+    .calc-answer-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      margin-bottom: var(--space-md);
+    }
+    .calc-equation {
+      font-size: var(--headline-size);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+    .calc-rule-badge {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      font-weight: 700;
+      font-size: var(--label-size);
+    }
+    .calc-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+    .calc-step-card {
+      background: var(--surface-container-low);
+      padding: var(--space-md);
+      border-left: 4px solid var(--primary);
+    }
+    .calc-step-card--carry {
+      border-left-color: var(--data-2);
+    }
+    .calc-step-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .calc-step-math {
+      font-weight: 700;
+      font-size: 1.0625rem;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.5;
+    }
+    .calc-assembly {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .assembly-part {
+      background: var(--background);
+      border: 2px solid var(--on-surface);
+      padding: var(--space-xs) var(--space-md);
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+    .assembly-part--final {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Worked Examples */
+    .example-card {
+      border-top: 2px solid var(--on-surface);
+      padding: var(--space-md) 0 var(--space-lg) 0;
+      margin-bottom: var(--space-md);
+    }
+    .example-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-sm);
+    }
+    .example-formula {
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      font-variant-numeric: tabular-nums;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: var(--space-xs) var(--space-sm);
+    }
+    .example-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+      margin: var(--space-md) 0;
+    }
+    .example-step {
+      background: var(--surface-container-low);
+      padding: var(--space-md);
+      border-left: 3px solid var(--tertiary);
+    }
+    .example-step h4 {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Tables — Handbook style: no vertical lines, no zebra, hairline rows */
+    .table-wrap {
+      overflow-x: auto;
+      margin: var(--space-md) 0 var(--space-lg) 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-variant-numeric: tabular-nums;
+    }
+    th {
+      font-weight: 700;
+      padding: var(--space-sm) var(--space-md) var(--space-sm) 0;
+      border-bottom: 2px solid var(--on-surface);
+      color: var(--on-surface);
+      vertical-align: bottom;
+    }
+    td {
+      padding: var(--space-sm) var(--space-md) var(--space-sm) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    .num-col {
+      text-align: right;
+      font-weight: 700;
+      padding-right: 0;
+      white-space: nowrap;
+    }
+
+    /* 10 MCQ Interactive Section */
+    .mcq-topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      margin-bottom: var(--space-lg);
+    }
+    .mcq-score {
+      font-size: var(--subhead-size);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+    .mcq-list {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .mcq-card {
+      padding-bottom: var(--space-lg);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .mcq-q {
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      margin-bottom: var(--space-md);
+    }
+    .mcq-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .mcq-opt {
+      min-height: 46px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: 2px solid var(--outline);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 1.0625rem;
+      font-variant-numeric: tabular-nums;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .mcq-opt:hover:not(:disabled) {
+      background: var(--surface-container-low);
+    }
+    .mcq-opt:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+    .mcq-opt.is-correct {
+      background: var(--positive-surface);
+      border-color: var(--positive);
+      color: var(--positive);
+    }
+    .mcq-opt.is-wrong {
+      background: var(--error-surface);
+      border-color: var(--error);
+      color: var(--error);
+    }
+    .mcq-feedback {
+      margin-top: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      font-size: var(--label-size);
+      display: none;
+    }
+    .mcq-feedback.visible {
+      display: block;
+    }
+    .mcq-feedback.ok {
+      border-left: var(--inset-positive-rule);
+      background: var(--positive-surface);
+      color: var(--positive);
+      font-weight: 600;
+    }
+    .mcq-feedback.err {
+      border-left: var(--inset-error-rule);
+      background: var(--background);
+      color: var(--error);
+      font-weight: 600;
+    }
+
+    /* 50 Practice Exercises */
+    .practice-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: 0 var(--space-xl);
+    }
+    .reveal-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+    }
+    .reveal-btn:hover {
+      background: var(--surface-container);
+    }
+    .reveal-btn.revealed {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--tertiary);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: var(--space-sm);
+      margin: var(--space-md) 0;
+    }
+    details.faq-item {
+      border-bottom: 1px solid var(--outline-variant);
+      padding: var(--space-sm) 0;
+    }
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: var(--body-size);
+      cursor: pointer;
+      padding: var(--space-sm) 0;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      min-height: 44px;
+    }
+    details.faq-item summary::after {
+      content: '+';
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--tertiary);
+      flex-shrink: 0;
+    }
+    details.faq-item[open] summary::after {
+      content: '−';
+    }
+    .faq-answer {
+      padding: var(--space-xs) 0 var(--space-md) var(--space-md);
+      border-left: 3px solid var(--outline-variant);
+      color: var(--on-surface);
+    }
+
+    /* Sidebar (1/3 column) */
+    aside.side-col {
+      display: grid;
+      gap: var(--space-lg);
+      position: sticky;
+      top: var(--space-lg);
+    }
+    .side-box {
+      border-top: 4px solid var(--primary);
+      background: var(--surface-container-low);
+      padding: var(--space-md);
+    }
+    .side-box h3 {
+      margin-top: 0;
+      font-size: 1.0625rem;
+      margin-bottom: var(--space-sm);
+    }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .toc-list a {
+      display: block;
+      padding: var(--space-xs) 0;
+      font-size: var(--label-size);
+      font-weight: 600;
+      border-bottom: 1px solid var(--outline-variant);
+      text-decoration: none;
+    }
+    .toc-list a:hover {
+      text-decoration: underline;
+    }
+    .summary-kv {
+      display: grid;
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-xs) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      font-size: var(--label-size);
+    }
+    .summary-row strong {
+      font-weight: 700;
+    }
+
+    /* Academy Bangladesh Reference & Footer */
+    .academy-box {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-lg);
+      margin-top: var(--space-xl);
+    }
+    .copy-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .domain-pill {
+      background: var(--background);
+      border: 2px solid var(--outline);
+      padding: var(--space-xs) var(--space-md);
+      font-weight: 800;
+      font-size: 1rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .copy-status {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--positive);
+    }
+
+    footer.site-footer {
+      max-width: 1180px;
+      margin: var(--space-xl) auto 0 auto;
+      padding: var(--space-lg);
+      border-top: 2px solid var(--on-surface);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+      }
+      aside.side-col {
+        position: static;
+        order: 2;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .top-band {
+        padding: var(--space-md) var(--space-md) 0 var(--space-md);
+      }
+      .page-grid {
+        grid-template-columns: 1fr;
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .calc-inputs-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .field-group {
+        max-width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Index Header -->
+  <header class="top-band">
+    <div class="index-header">
+      <span>গণিত সহায়িকা • ধাপে ধাপে দ্রুত হিসাব</span>
+      <div class="index-meta">
+        <span class="status-tag">বিনামূল্যে শিক্ষামূলক গাইড</span>
+        <span>হালনাগাদ: ২৬ ডিসেম্বর ২০২৬</span>
+      </div>
+    </div>
+
+    <nav class="quick-nav" aria-label="পৃষ্ঠার দ্রুত সূচিপত্র">
+      <a href="#main-trick">মূল কৌশল</a>
+      <a href="#examples">উদাহরণসমূহ</a>
+      <a href="#carry-rule">ছোট সংখ্যা ও ক্যারি নিয়ম</a>
+      <a href="#decision-table">নিয়ম তালিকা</a>
+      <a href="#calculator">অনলাইন ক্যালকুলেটর</a>
+      <a href="#mcq">১০টি MCQ অনুশীলন</a>
+      <a href="#practice-50">৫০টি অনুশীলনী</a>
+      <a href="#faq">সাধারণ জিজ্ঞাসা</a>
+      <a href="#academy-bangladesh">Academy Bangladesh</a>
+    </nav>
+  </header>
+
+  <div class="page-grid">
+    <main>
+      <!-- Hero / Introduction -->
+      <article>
+        <section class="hero-block" aria-labelledby="page-title">
+          <h1 id="page-title">১০০-এর নিচে দুটি সংখ্যার গুণ করার সহজ কৌশল</h1>
+          <p class="hero-lede">
+            সাধারণ গুণের দীর্ঘ হিসাব ছাড়াই মাত্র কয়েক সেকেন্ডে ১০০-এর নিচে যেকোনো দুটি সংখ্যার গুণফল বের করুন। ১০০ থেকে প্রতিটি সংখ্যার ঘাটতি ব্যবহার করে মুখে মুখে বড় গুণ করার সম্পূর্ণ নিয়ম, উদাহরণ, ক্যালকুলেটর ও অনুশীলনী এখানে সাজানো হয়েছে।
+          </p>
+          <div class="author-byline">
+            <span>মূল প্রবন্ধ ও সূত্র: <strong>মুক্তাদির শাবাব (Muktadir Shabab)</strong></span>
+            <span>উৎস প্ল্যাটফর্ম: <strong>Academy Bangladesh (academybangladesh.com)</strong></span>
+          </div>
+        </section>
+
+        <!-- Key Figures Summary -->
+        <div class="key-figures" aria-label="কৌশলের মূল সারসংক্ষেপ">
+          <div class="figure-panel">
+            <div class="figure-label">ভিত্তি সংখ্যা (Base)</div>
+            <div class="figure-val">১০০</div>
+            <div class="figure-desc">প্রতিটি সংখ্যা ১০০ থেকে কত কম তা থেকে হিসাব শুরু হয়।</div>
+          </div>
+          <div class="figure-panel">
+            <div class="figure-label">শেষ অংশের অঙ্ক</div>
+            <div class="figure-val">২ অঙ্ক</div>
+            <div class="figure-desc">ঘাটতির গুণফলের শেষ দুই অঙ্ক ডান পাশে বসে; ১ অঙ্ক হলে আগে ০ বসে।</div>
+          </div>
+          <div class="figure-panel">
+            <div class="figure-label">অনুশীলন ভাণ্ডার</div>
+            <div class="figure-val">৬০টি অঙ্ক</div>
+            <div class="figure-desc">তাৎক্ষণিক সমাধানসহ ১০টি MCQ ও ৫০টি অনুশীলনী।</div>
+          </div>
+        </div>
+
+        <!-- Intro Narrative -->
+        <section id="intro">
+          <p>
+            এই পদ্ধতিতে সাধারণ গুণের মতো ওপর-নিচ বসিয়ে দীর্ঘ হিসাব না করেই দ্রুত গুণফল বের করা যায়। বিশেষ করে ১০০-এর কাছাকাছি সংখ্যার গুণ করার ক্ষেত্রে এটি অত্যন্ত কার্যকর।
+          </p>
+          <p>
+            এই কৌশলে প্রথমে প্রতিটি সংখ্যার <strong>১০০ থেকে ঘাটতি (Deficit)</strong> বের করতে হয়। এরপর ঘাটতি দুটি ব্যবহার করে গুণফলের প্রথম অংশ ও শেষ অংশ নির্ণয় করা হয়। আর সংখ্যা দুটি ১০০ থেকে অনেক ছোট হলে একটি অতিরিক্ত ক্যারি (Carry) নিয়ম প্রয়োগ করতে হয়।
+          </p>
+        </section>
+
+        <!-- Section 1: Main Trick -->
+        <section id="main-trick">
+          <h2>মূল কৌশল: ১০০-এর কাছাকাছি সংখ্যার গুণ</h2>
+          <p>১০০-এর কাছাকাছি দুটি সংখ্যা গুণ করার ক্ষেত্রে নিচের পাঁচটি সহজ ধাপ অনুসরণ করুন:</p>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-badge">১</span>
+              <div class="step-content">
+                <strong>প্রথম সংখ্যার ঘাটতি বের করুন</strong>
+                প্রথম সংখ্যাটি ১০০ থেকে কত কম, তা বিয়োগ করে বের করুন (১০০ − প্রথম সংখ্যা)।
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">২</span>
+              <div class="step-content">
+                <strong>দ্বিতীয় সংখ্যার ঘাটতি বের করুন</strong>
+                দ্বিতীয় সংখ্যাটি ১০০ থেকে কত কম, তা বিয়োগ করে বের করুন (১০০ − দ্বিতীয় সংখ্যা)।
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">৩</span>
+              <div class="step-content">
+                <strong>গুণফলের প্রথম অংশ বের করুন</strong>
+                ঘাটতি দুটি যোগ করে ১০০ থেকে বিয়োগ করুন। এতে গুণফলের বাম পাশের প্রথম অংশ পাওয়া যাবে।
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">৪</span>
+              <div class="step-content">
+                <strong>গুণফলের শেষ দুই অঙ্ক বের করুন</strong>
+                ঘাটতি দুটি গুণ করুন। এই গুণফল থেকে উত্তরের শেষ দুই অঙ্ক পাওয়া যাবে।
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">৫</span>
+              <div class="step-content">
+                <strong>এক অঙ্ক হলে আগে শূন্য বসান</strong>
+                শেষ অংশের গুণফল এক অঙ্কের হলে (যেমন ১ × ২ = ২) তার আগে শূন্য বসিয়ে দুই অঙ্ক (০২) পূর্ণ করুন।
+              </div>
+            </li>
+          </ol>
+
+          <div class="inset">
+            <div class="inset-title">আড়াআড়ি বিয়োগের বিকল্প টিপস</div>
+            <p>
+              প্রথম অংশ বের করার আরেকটি দ্রুত উপায় হলো প্রথম সংখ্যা থেকে দ্বিতীয় সংখ্যার ঘাটতি বিয়োগ করা, অথবা দ্বিতীয় সংখ্যা থেকে প্রথম সংখ্যার ঘাটতি বিয়োগ করা। দুটিতেই ফলাফল একই আসে — যেমন ৯৮ − ৯ = ৮৯, আবার ৯১ − ২ = ৮৯।
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 2: Worked Examples 1 & 2 -->
+        <section id="examples">
+          <h2>উদাহরণের মাধ্যমে কৌশলটি বুঝে নিই</h2>
+
+          <div class="example-card">
+            <div class="example-header">
+              <h3>উদাহরণ ১: ৯৮ × ৯১</h3>
+              <span class="example-formula">উত্তর: ৮৯১৮</span>
+            </div>
+            <div class="example-steps">
+              <div class="example-step">
+                <h4>প্রথম ধাপ: ঘাটতি বের করি</h4>
+                <p>৯৮-এর ঘাটতি = ১০০ − ৯৮ = <strong>২</strong><br>৯১-এর ঘাটতি = ১০০ − ৯১ = <strong>৯</strong></p>
+              </div>
+              <div class="example-step">
+                <h4>দ্বিতীয় ধাপ: প্রথম অংশ</h4>
+                <p>ঘাটতির যোগফল: ২ + ৯ = ১১<br>১০০ − ১১ = <strong>৮৯</strong></p>
+              </div>
+              <div class="example-step">
+                <h4>তৃতীয় ধাপ: শেষ অংশ</h4>
+                <p>ঘাটতি গুণ করি: ২ × ৯ = <strong>১৮</strong><br>পাশাপাশি: <strong>৮৯ | ১৮ = ৮৯১৮</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="example-card">
+            <div class="example-header">
+              <h3>উদাহরণ ২: ৮৮ × ৯৩</h3>
+              <span class="example-formula">উত্তর: ৮১৮৪</span>
+            </div>
+            <div class="example-steps">
+              <div class="example-step">
+                <h4>প্রথম ধাপ: ঘাটতি বের করি</h4>
+                <p>৮৮-এর ঘাটতি = ১০০ − ৮৮ = <strong>১২</strong><br>৯৩-এর ঘাটতি = ১০০ − ৯৩ = <strong>৭</strong></p>
+              </div>
+              <div class="example-step">
+                <h4>দ্বিতীয় ধাপ: প্রথম অংশ</h4>
+                <p>ঘাটতির যোগফল: ১২ + ৭ = ১৯<br>১০০ − ১৯ = <strong>৮১</strong></p>
+              </div>
+              <div class="example-step">
+                <h4>তৃতীয় ধাপ: শেষ অংশ</h4>
+                <p>ঘাটতি গুণ করি: ১২ × ৭ = <strong>৮৪</strong><br>পাশাপাশি: <strong>৮১ | ৮৪ = ৮১৮৪</strong></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Carry Rule & Smaller Numbers -->
+        <section id="carry-rule">
+          <h2>সংখ্যাগুলো ১০০ থেকে অনেক ছোট হলে কী করবেন?</h2>
+          <p>
+            যদি সংখ্যা দুটি ১০০ থেকে অনেক ছোট হয়, তাহলে তাদের ঘাটতি বড় হয় এবং ঘাটতি দুটি গুণ করলে ফলাফল ১০০-এর বেশি হতে পারে। তখন শুধু শেষ দুই অঙ্ক নিলে হবে না — <strong>ক্যারি (Carry)-এর নিয়ম</strong> প্রয়োগ করতে হবে।
+          </p>
+          <p>
+            কারণ ১০০-কে ভিত্তি ধরে গুণ করার ক্ষেত্রে উত্তরের শেষ অংশে সব সময় ঠিক দুটি অঙ্ক রাখতে হয়। যেমন, <strong>৮৯ × ৮৯</strong> হিসাব করি: ৮৯ সংখ্যাটি ১০০ থেকে ১১ কম, তাই দুটি ঘাটতির গুণফল ১১ × ১১ = ১২১। এখানে ১২১-এর শেষের দুটি অঙ্ক <strong>২১</strong> ডান পাশে বসবে এবং অতিরিক্ত <strong>১</strong> বাম পাশের অংশের সঙ্গে যোগ হবে। আড়াআড়ি বিয়োগ করলে পাই ৮৯ − ১১ = ৭৮। এবার Carry-এর ১ যোগ করলে হয় ৭৯। তাই উত্তর হবে <strong>৭৯২১</strong>।
+          </p>
+
+          <div class="inset">
+            <div class="inset-title">সহজ সূত্র (ভাগফল ও ভাগশেষের নিয়ম)</div>
+            <p>
+              ঘাটতির গুণফলকে <strong>১০০ দিয়ে ভাগ</strong> করলে যে ভাগফল পাওয়া যাবে, সেটি প্রথম অংশের সঙ্গে যোগ করতে হবে। আর ভাগশেষ হবে উত্তরের শেষ দুই অঙ্ক। প্রথম অংশ ঋণাত্মক হলেও ঠিক একই নিয়মে হিসাব করতে হবে।
+            </p>
+          </div>
+
+          <div class="example-card">
+            <div class="example-header">
+              <h3>উদাহরণ ৩: ৫৩ × ২২ (ঋণাত্মক প্রথম অংশ ও ক্যারি)</h3>
+              <span class="example-formula">উত্তর: ১১৬৬</span>
+            </div>
+            <div class="example-steps">
+              <div class="example-step">
+                <h4>প্রথম ধাপ: ঘাটতি বের করি</h4>
+                <p>৫৩-এর ঘাটতি = ১০০ − ৫৩ = <strong>৪৭</strong><br>২২-এর ঘাটতি = ১০০ − ২২ = <strong>৭৮</strong></p>
+              </div>
+              <div class="example-step">
+                <h4>দ্বিতীয় ধাপ: প্রথম অংশ</h4>
+                <p>৪৭ + ৭৮ = ১২৫<br>১০০ − ১২৫ = <strong>−২৫</strong> (ঋণাত্মক)</p>
+              </div>
+              <div class="example-step">
+                <h4>তৃতীয় ধাপ: গুণ ও ক্যারি যোগ</h4>
+                <p>৪৭ × ৭৮ = ৩৬৬৬ (শেষ দুই অঙ্ক <strong>৬৬</strong>, বাকি <strong>৩৬</strong>)<br>−২৫ + ৩৬ = <strong>১১</strong> → <strong>১১ | ৬৬ = ১১৬৬</strong></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 4: Decision Table -->
+        <section id="decision-table">
+          <h2>কখন কোন নিয়ম ব্যবহার করবেন?</h2>
+          <p>সংখ্যার অবস্থা অনুযায়ী কোন পদক্ষেপ নেবেন তা এক নজরে দেখে নিন:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">সংখ্যার অবস্থা</th>
+                  <th scope="col">করণীয় নিয়ম</th>
+                  <th scope="col">উদাহরণ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>সংখ্যা দুটি ১০০-এর কাছাকাছি</td>
+                  <td>সাধারণ নিয়ম ব্যবহার করুন (ঘাটতির যোগফল ১০০ থেকে বিয়োগ, ঘাটতি গুণ)।</td>
+                  <td class="num-col">৯৮ × ৯১ = ৮৯১৮</td>
+                </tr>
+                <tr>
+                  <td>ঘাটতির গুণফল দুই অঙ্কের</td>
+                  <td>গুণফলের শেষ দুই অঙ্ক সরাসরি ডান পাশে বসান।</td>
+                  <td class="num-col">৮৮ × ৯৩ = ৮১৮৪</td>
+                </tr>
+                <tr>
+                  <td>ঘাটতির গুণফল এক অঙ্কের</td>
+                  <td>দুই অঙ্ক পূর্ণ করতে একক অঙ্কটির আগে একটি শূন্য (০) বসান।</td>
+                  <td class="num-col">৯৯ × ৯৬ = ৯৫০৪</td>
+                </tr>
+                <tr>
+                  <td>ঘাটতির গুণফল দুই অঙ্কের বেশি</td>
+                  <td>শেষ দুই অঙ্ক রেখে বাকি অংশ (১০০ দিয়ে ভাগফল) প্রথম অংশে যোগ করুন।</td>
+                  <td class="num-col">৮৯ × ৮৯ = ৭৯২১</td>
+                </tr>
+                <tr>
+                  <td>প্রথম অংশ ঋণাত্মক হয়</td>
+                  <td>ভয় না পেয়ে ঘাটতির গুণফলের অতিরিক্ত অংশ ঋণাত্মক সংখ্যার সাথে যোগ করুন।</td>
+                  <td class="num-col">৫৩ × ২২ = ১১৬৬</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Section 5: Online Calculator -->
+        <section id="calculator">
+          <h2>১০০-এর নিচে সংখ্যার গুণ করার অনলাইন ক্যালকুলেটর</h2>
+          <p>
+            নিচে ১ থেকে ৯৯-এর মধ্যে যেকোনো দুটি সংখ্যা লিখুন এবং <strong>হিসাব করুন</strong> বোতামে চাপ দিন। ক্যালকুলেটরটি দেখাবে কীভাবে ১০০-এর ঘাটতি ব্যবহার করে ধাপে ধাপে গুণফল বের করা হয়েছে।
+          </p>
+
+          <div class="calc-panel">
+            <div class="calc-inputs-row">
+              <div class="field-group" id="group-num-a">
+                <label class="field-label" for="calc-a">প্রথম সংখ্যা</label>
+                <span class="field-hint">১ থেকে ৯৯-এর মধ্যে সংখ্যা দিন</span>
+                <input class="field-input" type="number" id="calc-a" min="1" max="99" value="53" oninput="onCalcInput()">
+              </div>
+
+              <div class="field-group" id="group-num-b">
+                <label class="field-label" for="calc-b">দ্বিতীয় সংখ্যা</label>
+                <span class="field-hint">১ থেকে ৯৯-এর মধ্যে সংখ্যা দিন</span>
+                <input class="field-input" type="number" id="calc-b" min="1" max="99" value="22" oninput="onCalcInput()">
+              </div>
+
+              <button type="button" class="button" onclick="calculateAndSave()">হিসাব করুন</button>
+            </div>
+
+            <div class="calc-error-msg" id="calc-error" role="alert"></div>
+
+            <div class="preset-row" aria-label="দ্রুত উদাহরণ লোড করুন">
+              <span class="preset-caption">উদাহরণ চেষ্টা করুন:</span>
+              <button type="button" class="button button--secondary preset-btn" onclick="loadPreset(98, 91)">৯৮ × ৯১</button>
+              <button type="button" class="button button--secondary preset-btn" onclick="loadPreset(99, 96)">৯৯ × ৯৬ (০ বসানো)</button>
+              <button type="button" class="button button--secondary preset-btn" onclick="loadPreset(89, 89)">৮৯ × ৮৯ (ক্যারি)</button>
+              <button type="button" class="button button--secondary preset-btn" onclick="loadPreset(53, 22)">৫৩ × ২২ (ঋণাত্মক অংশ)</button>
+            </div>
+
+            <div class="calc-result-box" id="calc-output" aria-live="polite">
+              <div class="calc-answer-banner">
+                <div class="calc-equation" id="calc-equation">৫৩ × ২২ = ১১৬৬</div>
+                <span class="calc-rule-badge" id="calc-rule-badge">ক্যারি ও ঋণাত্মক প্রথম অংশের নিয়ম</span>
+              </div>
+
+              <div class="calc-steps-grid" id="calc-steps-grid">
+                <!-- Populated dynamically -->
+              </div>
+
+              <div class="calc-assembly" id="calc-assembly">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 6: 10 MCQ Practice -->
+        <section id="mcq">
+          <h2>১০টি MCQ: গুণ করার কৌশল অনুশীলন</h2>
+          <p>
+            প্রতিটি প্রশ্নের সঠিক উত্তর নির্বাচন করুন। সঠিক উত্তর সবুজ এবং ভুল উত্তর লাল রঙে তাৎক্ষণিক ব্যাখ্যাসহ দেখানো হবে। আপনার অগ্রগতি স্বয়ংক্রিয়ভাবে সংরক্ষিত থাকবে।
+          </p>
+
+          <div class="mcq-topbar">
+            <div class="mcq-score" id="mcq-score-text">আপনার সঠিক উত্তর: ০ / ১০ (সমাধান করা হয়েছে: ০ / ১০)</div>
+            <button type="button" class="button button--secondary" id="mcq-reset-btn" onclick="resetMcqQuiz(this)">আবার অনুশীলন করুন</button>
+          </div>
+
+          <div class="mcq-list" id="mcq-container">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- Section 7: 50 Practice Exercises -->
+        <section id="practice-50">
+          <h2>৫০টি অনুশীলনী ও উত্তর</h2>
+          <p>
+            নিচের অঙ্কগুলো আগে নিজে মুখে মুখে বা খাতায় সমাধান করুন। এরপর <strong>উত্তর দেখুন</strong> বোতামে ক্লিক করে অথবা একসাথে সব উত্তর দেখিয়ে নিজের হিসাব মিলিয়ে নিন।
+          </p>
+
+          <div class="practice-controls">
+            <div class="filter-group" role="group" aria-label="অনুশীলনী ফিল্টার">
+              <button type="button" class="button button--secondary is-active" id="filter-all" onclick="setPracticeFilter('all')">সবগুলো (৫০)</button>
+              <button type="button" class="button button--secondary" id="filter-1" onclick="setPracticeFilter('1-20')">১–২০ (৯০-এর ঘর)</button>
+              <button type="button" class="button button--secondary" id="filter-2" onclick="setPracticeFilter('21-40')">২১–৪০ (৮০ ও ৯০)</button>
+              <button type="button" class="button button--secondary" id="filter-3" onclick="setPracticeFilter('41-50')">৪১–৫০ (৮০-এর বর্গ)</button>
+            </div>
+            <button type="button" class="button button--secondary" id="toggle-all-ans-btn" onclick="toggleAllPracticeAnswers()">সব উত্তর দেখুন</button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">ক্রম</th>
+                  <th scope="col">গুণ</th>
+                  <th scope="col">ঘাটতি</th>
+                  <th scope="col" class="num-col">উত্তর</th>
+                </tr>
+              </thead>
+              <tbody id="practice-tbody">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Section 8: FAQ -->
+        <section id="faq">
+          <h2>সাধারণ জিজ্ঞাসা (FAQ)</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>১. ১০০-এর নিচে দুটি সংখ্যার গুণ করার সহজ কৌশল কী?</summary>
+              <div class="faq-answer">
+                প্রথমে সংখ্যা দুটি ১০০ থেকে কত কম, তা বের করুন। ঘাটতি দুটি যোগ করে ১০০ থেকে বিয়োগ করুন। এরপর ঘাটতি দুটি গুণ করে শেষ অংশ বের করুন।
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>২. এই নিয়ম কি ১০০-এর কাছাকাছি সংখ্যার জন্য বেশি কার্যকর?</summary>
+              <div class="faq-answer">
+                হ্যাঁ। সংখ্যা দুটি ১০০-এর কাছাকাছি হলে ঘাটতি ছোট হয়। তাই হিসাব করাও অনেক সহজ হয় এবং কয়েক সেকেন্ডেই মুখে মুখে উত্তর বলে দেওয়া যায়।
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>৩. শেষ অংশে শূন্য বসাতে হয় কেন?</summary>
+              <div class="faq-answer">
+                ১০০ ভিত্তিক গুণের নিয়মে শেষ অংশে সব সময় দুটি অঙ্ক রাখতে হয়। যেমন, ১ × ২ = ২ হলে সেটিকে দুই অঙ্কে রূপান্তর করতে ০২ লিখতে হবে।
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>৪. সংখ্যা দুটি ১০০ থেকে অনেক ছোট হলে কী করতে হবে?</summary>
+              <div class="faq-answer">
+                ঘাটতি দুটি গুণ করার পর ফলাফল ১০০-এর বেশি হলে সেটিকে ১০০ দিয়ে ভাগ করুন। ভাগফল প্রথম অংশের সঙ্গে যোগ করুন এবং ভাগশেষকে শেষ দুই অঙ্ক হিসেবে বসান।
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>৫. এই নিয়মে কি ৫৩ × ২২-এর মতো গুণ করা যায়?</summary>
+              <div class="faq-answer">
+                হ্যাঁ। ১০০ থেকে দুটি সংখ্যার ঘাটতি (৪৭ ও ৭৮) বের করে একই নিয়ম প্রয়োগ করতে হবে। ঘাটতির গুণফল (৩৬৬৬) ১০০-এর বেশি হওয়ায় অতিরিক্ত অংশ (৩৬) প্রথম অংশের (−২৫) সঙ্গে যোগ করে (−২৫ + ৩৬ = ১১) উত্তর পাওয়া যায় ১১৬৬।
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>৬. এই কৌশল শেখার সুবিধা কী?</summary>
+              <div class="faq-answer">
+                এই কৌশলে সাধারণ গুণের দীর্ঘ হিসাব ছাড়াই দ্রুত গুণফল বের করা যায়। নিয়মিত অনুশীলন করলে মানসিক গণনার (Mental Math) দক্ষতা বাড়ে এবং পরীক্ষার হলে ক্যালকুলেটর ছাড়াই দ্রুত হিসাব করা যায়।
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- Section 9: Academy Bangladesh & References -->
+        <section id="academy-bangladesh">
+          <h2>মূল ওয়েবসাইট ও তথ্যসূত্র: Academy Bangladesh</h2>
+          <div class="academy-box">
+            <div class="inset-title">আরও গণিত নোট ও বিস্তারিত টিউটোরিয়ালের জন্য</div>
+            <p>
+              এই সম্পূর্ণ পাঠটি <strong>Academy Bangladesh</strong> (বাংলাদেশ একাডেমী)-এর ওপেন সোর্স শিক্ষা বিশ্বকোষের ওপর ভিত্তি করে তৈরি। মুক্তাদির শাবাব (Muktadir Shabab)-এর উদ্যোগে পরিচালিত এই প্ল্যাটফর্মে গণিত, ইংরেজি গ্রামার, আইসিটি ও একাডেমিক বিষয়ের আরও বিস্তারিত বাংলা ও ইংরেজি গাইড পাওয়া যায়।
+            </p>
+            <p>
+              সম্পর্কিত আরও পাঠ: <strong>অনুপাত ও সমানুপাত (পরিচিতি, সূত্র ও প্রয়োগ)</strong> এবং <strong>বীজগণিতের সূত্রসমূহ ও পরিচিতি</strong>।
+            </p>
+            <div class="copy-row">
+              <span class="domain-pill" id="main-site-domain">academybangladesh.com/2026/12/multiplytricks.html</span>
+              <button type="button" class="button button--secondary" onclick="copyMainWebsite()">ওয়েবসাইটের ঠিকানা কপি করুন</button>
+              <span class="copy-status" id="copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <h3>তথ্যসূত্র ও কৃতজ্ঞতা</h3>
+          <ul>
+            <li>মূল বাংলা ও ইংরেজি প্রবন্ধ: <em>১০০ এর নিচে সংখ্যার গুণ করার সহজ কৌশল</em> — Academy Bangladesh (Muktadir Shabab)</li>
+            <li>সহায়ক গ্রন্থ: <em>Basic to Magic Math</em></li>
+            <li>তাত্ত্বিক ভিত্তি: <em>Vedic Maths — Nikhilam Navatashcaramam Dashatah (Base 100 Method)</em>, NCERT Educational Trend এবং VJ Classes</li>
+          </ul>
+        </section>
+      </article>
+    </main>
+
+    <!-- Sticky Reference Sidebar -->
+    <aside class="side-col" aria-label="পৃষ্ঠার নির্দেশিকা ও সূত্র">
+      <div class="side-box">
+        <h3>সূচিপত্র</h3>
+        <ul class="toc-list">
+          <li><a href="#main-trick">১. মূল কৌশল (৫টি ধাপ)</a></li>
+          <li><a href="#examples">২. উদাহরণ ১ ও ২ (৯৮×৯১, ৮৮×৯৩)</a></li>
+          <li><a href="#carry-rule">৩. ক্যারি ও ছোট সংখ্যার নিয়ম</a></li>
+          <li><a href="#decision-table">৪. কখন কোন নিয়ম ব্যবহার করবেন?</a></li>
+          <li><a href="#calculator">৫. অনলাইন ক্যালকুলেটর</a></li>
+          <li><a href="#mcq">৬. ১০টি MCQ অনুশীলন</a></li>
+          <li><a href="#practice-50">৭. ৫০টি অনুশীলনী ও উত্তর</a></li>
+          <li><a href="#faq">৮. সাধারণ জিজ্ঞাসা (FAQ)</a></li>
+          <li><a href="#academy-bangladesh">৯. Academy Bangladesh তথ্য</a></li>
+        </ul>
+      </div>
+
+      <div class="side-box">
+        <h3>দ্রুত সূত্র কার্ড</h3>
+        <p style="font-size: var(--label-size); margin-bottom: var(--space-sm);">
+          ধরি দুটি সংখ্যা <strong>ক</strong> ও <strong>খ</strong> (১০০-এর নিচে):
+        </p>
+        <div class="summary-kv">
+          <div class="summary-row">
+            <span>ঘাটতি (দ<sub>১</sub>, দ<sub>২</sub>)</span>
+            <strong>১০০ − ক, ১০০ − খ</strong>
+          </div>
+          <div class="summary-row">
+            <span>বাম অংশ</span>
+            <strong>১০০ − (দ<sub>১</sub> + দ<sub>২</sub>)</strong>
+          </div>
+          <div class="summary-row">
+            <span>ডান অংশ</span>
+            <strong>দ<sub>১</sub> × দ<sub>২</sub> (২ অঙ্ক)</strong>
+          </div>
+          <div class="summary-row">
+            <span>ক্যারি (&gt;৯৯ হলে)</span>
+            <strong>ভাগফল বাম অংশে যোগ</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-box">
+        <h3>মূল ওয়েবসাইট</h3>
+        <p style="font-size: var(--label-size); margin-bottom: var(--space-sm);">
+          Academy Bangladesh — ফ্রি ওপেন-সোর্স শিক্ষা প্ল্যাটফর্ম। আরও গণিত, ইংরেজি ও আইসিটি টিউটোরিয়াল পড়তে ভিজিট করুন:
+        </p>
+        <p style="font-weight: 800; font-size: var(--label-size); margin-bottom: 0;">
+          academybangladesh.com
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <span>১০০-এর নিচে সংখ্যার গুণ করার সহজ কৌশল — বাংলা গণিত সহায়িকা ও ক্যালকুলেটর</span>
+    <span>মূল সূত্র: Academy Bangladesh (academybangladesh.com) • ২০২৬</span>
+  </footer>
+
+  <api-shim></api-shim>
+
+  <script>
+    const BN_DIGITS = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+
+    function toBn(val) {
+      return String(val).replace(/[0-9]/g, function(d) {
+        return BN_DIGITS[Number(d)];
+      });
+    }
+
+    const MCQ_DATA = [
+      {
+        id: 1,
+        a: 98,
+        b: 91,
+        q: `১. ৯৮ × ৯১ = কত?`,
+        options: [8910, 8918, 8818, 9018],
+        answer: 8918,
+        hint: `ঘাটতি ২ ও ৯। বাম অংশ: ১০০ − (২ + ৯) = ৮৯। ডান অংশ: ২ × ৯ = ১৮। উত্তর: ৮৯১৮।`
+      },
+      {
+        id: 2,
+        a: 88,
+        b: 93,
+        q: `২. ৮৮ × ৯৩ = কত?`,
+        options: [8180, 8284, 8184, 8084],
+        answer: 8184,
+        hint: `ঘাটতি ১২ ও ৭। বাম অংশ: ১০০ − (১২ + ৭) = ৮১। ডান অংশ: ১২ × ৭ = ৮৪। উত্তর: ৮১৮৪।`
+      },
+      {
+        id: 3,
+        a: 97,
+        b: 94,
+        q: `৩. ৯৭ × ৯৪ = কত?`,
+        options: [9118, 9218, 9018, 9114],
+        answer: 9118,
+        hint: `ঘাটতি ৩ ও ৬। বাম অংশ: ১০০ − (৩ + ৬) = ৯১। ডান অংশ: ৩ × ৬ = ১৮। উত্তর: ৯১১৮।`
+      },
+      {
+        id: 4,
+        a: 99,
+        b: 96,
+        q: `৪. ৯৯ × ৯৬ = কত?`,
+        options: [9506, 9604, 9404, 9504],
+        answer: 9504,
+        hint: `ঘাটতি ১ ও ৪। বাম অংশ: ১০০ − ৫ = ৯৫। ডান অংশ: ১ × ৪ = ৪, এক অঙ্ক হওয়ায় ০৪। উত্তর: ৯৫০৪।`
+      },
+      {
+        id: 5,
+        a: 85,
+        b: 92,
+        q: `৫. ৮৫ × ৯২ = কত?`,
+        options: [7825, 7820, 7720, 7810],
+        answer: 7820,
+        hint: `ঘাটতি ১৫ ও ৮। বাম অংশ: ১০০ − ২৩ = ৭৭। ডান অংশ: ১৫ × ৮ = ১২০ → ১ ক্যারি, ৭৭ + ১ = ৭৮ ও ২০। উত্তর: ৭৮২০।`
+      },
+      {
+        id: 6,
+        a: 76,
+        b: 83,
+        q: `৬. ৭৬ × ৮৩ = কত?`,
+        options: [6208, 6300, 6308, 6408],
+        answer: 6308,
+        hint: `ঘাটতি ২৪ ও ১৭। বাম অংশ: ১০০ − ৪১ = ৫৯। ডান অংশ: ২৪ × ১৭ = ৪০৮ → ৪ ক্যারি, ৫৯ + ৪ = ৬৩ ও ০৮। উত্তর: ৬৩০৮।`
+      },
+      {
+        id: 7,
+        a: 53,
+        b: 22,
+        q: `৭. ৫৩ × ২২ = কত?`,
+        options: [1166, 1156, 1266, 1066],
+        answer: 1166,
+        hint: `ঘাটতি ৪৭ ও ৭৮। বাম অংশ: ১০০ − ১২৫ = −২৫। ডান অংশ: ৪৭ × ৭৮ = ৩৬৬৬ → −২৫ + ৩৬ = ১১ ও ৬৬। উত্তর: ১১৬৬।`
+      },
+      {
+        id: 8,
+        a: 64,
+        b: 35,
+        q: `৮. ৬৪ × ৩৫ = কত?`,
+        options: [2140, 2230, 2245, 2240],
+        answer: 2240,
+        hint: `ঘাটতি ৩৬ ও ৬৫। বাম অংশ: ১০০ − ১০১ = −১। ডান অংশ: ৩৬ × ৬৫ = ২৩৪০ → −১ + ২৩ = ২২ ও ৪০। উত্তর: ২২৪০।`
+      },
+      {
+        id: 9,
+        a: 42,
+        b: 18,
+        q: `৯. ৪২ × ১৮ = কত?`,
+        options: [766, 756, 746, 758],
+        answer: 756,
+        hint: `ঘাটতি ৫৮ ও ৮২। বাম অংশ: ১০০ − ১৪০ = −৪০। ডান অংশ: ৫৮ × ৮২ = ৪৭৫৬ → −৪০ + ৪৭ = ৭ ও ৫৬। উত্তর: ৭৫৬।`
+      },
+      {
+        id: 10,
+        a: 91,
+        b: 87,
+        q: `১০. ৯১ × ৮৭ = কত?`,
+        options: [7817, 7919, 7917, 8017],
+        answer: 7917,
+        hint: `ঘাটতি ৯ ও ১৩। বাম অংশ: ১০০ − ২২ = ৭৮। ডান অংশ: ৯ × ১৩ = ১১৭ → ১ ক্যারি, ৭৮ + ১ = ৭৯ ও ১৭। উত্তর: ৭৯১৭।`
+      }
+    ];
+
+    const PRACTICE_50 = [
+      [1,99,97,9603],[2,98,96,9408],[3,97,95,9215],[4,96,94,9024],[5,95,93,8835],
+      [6,99,94,9306],[7,98,93,9114],[8,97,92,8924],[9,96,91,8736],[10,95,92,8740],
+      [11,99,99,9801],[12,98,98,9604],[13,97,97,9409],[14,96,96,9216],[15,95,95,9025],
+      [16,94,94,8836],[17,93,93,8649],[18,92,92,8464],[19,91,91,8281],[20,90,90,8100],
+      [21,89,99,8811],[22,88,98,8624],[23,87,97,8439],[24,86,96,8256],[25,85,95,8075],
+      [26,84,94,7896],[27,83,93,7719],[28,82,92,7544],[29,81,91,7371],[30,80,90,7200],
+      [31,99,89,8811],[32,98,88,8624],[33,97,87,8439],[34,96,86,8256],[35,95,85,8075],
+      [36,94,84,7896],[37,93,83,7719],[38,92,82,7544],[39,91,81,7371],[40,90,80,7200],
+      [41,89,89,7921],[42,88,88,7744],[43,87,87,7569],[44,86,86,7396],[45,85,85,7225],
+      [46,84,84,7056],[47,83,83,6889],[48,82,82,6724],[49,81,81,6561],[50,80,80,6400]
+    ];
+
+    let appState = {
+      calcA: 53,
+      calcB: 22,
+      mcqAnswers: {},
+      practiceFilter: 'all',
+      showAllPractice: false,
+      revealedRows: {}
+    };
+
+    async function persistState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (err) {
+        // Ignore persistence errors silently in non-shim environments
+      }
+    }
+
+    function renderCalculator(a, b) {
+      const errBox = document.getElementById('calc-error');
+      const groupA = document.getElementById('group-num-a');
+      const groupB = document.getElementById('group-num-b');
+      const eqEl = document.getElementById('calc-equation');
+      const badgeEl = document.getElementById('calc-rule-badge');
+      const stepsEl = document.getElementById('calc-steps-grid');
+      const assemblyEl = document.getElementById('calc-assembly');
+
+      if (!errBox || !eqEl || !badgeEl || !stepsEl || !assemblyEl) return;
+
+      if (groupA) groupA.classList.remove('has-error');
+      if (groupB) groupB.classList.remove('has-error');
+
+      const validA = Number.isInteger(a) && a >= 1 && a <= 99;
+      const validB = Number.isInteger(b) && b >= 1 && b <= 99;
+
+      if (!validA || !validB) {
+        if (!validA && groupA) groupA.classList.add('has-error');
+        if (!validB && groupB) groupB.classList.add('has-error');
+        errBox.textContent = `দয়া করে ১ থেকে ৯৯-এর মধ্যে পূর্ণসংখ্যা দিন। এই কৌশলটি ১০০-এর নিচে ধনাত্মক পূর্ণসংখ্যার জন্য প্রযোজ্য।`;
+        errBox.classList.add('visible');
+        return;
+      }
+
+      errBox.classList.remove('visible');
+      errBox.textContent = '';
+
+      const defA = 100 - a;
+      const defB = 100 - b;
+      const sumDef = defA + defB;
+      const leftRaw = 100 - sumDef;
+      const rightRaw = defA * defB;
+      const carry = Math.floor(rightRaw / 100);
+      const rightTwoDigits = rightRaw % 100;
+      const rightStr = String(rightTwoDigits).padStart(2, '0');
+      const finalLeft = leftRaw + carry;
+      const product = a * b;
+
+      let ruleLabel = `সাধারণ ২-অঙ্কের নিয়ম`;
+      if (rightRaw < 10) {
+        ruleLabel = `এক অঙ্কের শেষ অংশ (আগে ০ বসবে)`;
+      } else if (leftRaw < 0) {
+        ruleLabel = `ক্যারি ও ঋণাত্মক প্রথম অংশের নিয়ম`;
+      } else if (rightRaw >= 100) {
+        ruleLabel = `ক্যারি নিয়ম (ঘাটতির গুণফল ১০০+)`;
+      }
+
+      eqEl.textContent = `${toBn(a)} × ${toBn(b)} = ${toBn(product)}`;
+      badgeEl.textContent = ruleLabel;
+
+      const step1Html = `
+        <div class="calc-step-card">
+          <div class="calc-step-label">ধাপ ১: ১০০ থেকে ঘাটতি নির্ণয়</div>
+          <div class="calc-step-math">
+            ${toBn(a)}-এর ঘাটতি = ১০০ − ${toBn(a)} = ${toBn(defA)}<br>
+            ${toBn(b)}-এর ঘাটতি = ১০০ − ${toBn(b)} = ${toBn(defB)}
+          </div>
+        </div>
+      `;
+
+      const step2Html = `
+        <div class="calc-step-card">
+          <div class="calc-step-label">ধাপ ২: বাম দিকের প্রথম অংশ</div>
+          <div class="calc-step-math">
+            ঘাটতির যোগফল = ${toBn(defA)} + ${toBn(defB)} = ${toBn(sumDef)}<br>
+            ১০০ − ${toBn(sumDef)} = ${leftRaw < 0 ? `−${toBn(Math.abs(leftRaw))}` : toBn(leftRaw)}
+          </div>
+        </div>
+      `;
+
+      let step3Detail = `${toBn(defA)} × ${toBn(defB)} = ${toBn(rightRaw)}`;
+      if (rightRaw < 10) {
+        step3Detail += `<br>এক অঙ্ক হওয়ায় আগে ০ → <strong>${toBn(rightStr)}</strong>`;
+      } else if (rightRaw >= 100) {
+        step3Detail += `<br>শেষ দুই অঙ্ক <strong>${toBn(rightStr)}</strong>, ক্যারি <strong>+${toBn(carry)}</strong>`;
+      } else {
+        step3Detail += `<br>শেষ দুই অঙ্ক = <strong>${toBn(rightStr)}</strong>`;
+      }
+
+      const step3Html = `
+        <div class="calc-step-card">
+          <div class="calc-step-label">ধাপ ৩: ঘাটতি দুটির গুণফল</div>
+          <div class="calc-step-math">${step3Detail}</div>
+        </div>
+      `;
+
+      let step4Html = '';
+      if (carry > 0) {
+        const leftText = leftRaw < 0 ? `−${toBn(Math.abs(leftRaw))}` : toBn(leftRaw);
+        step4Html = `
+          <div class="calc-step-card calc-step-card--carry">
+            <div class="calc-step-label">ধাপ ৪: ক্যারি যোগ</div>
+            <div class="calc-step-math">
+              ${leftText} + ${toBn(carry)} = <strong>${toBn(finalLeft)}</strong><br>
+              চূড়ান্ত বাম অংশ = ${toBn(finalLeft)}
+            </div>
+          </div>
+        `;
+      }
+
+      stepsEl.innerHTML = step1Html + step2Html + step3Html + step4Html;
+
+      const leftDisplay = finalLeft > 0 ? `<span class="assembly-part">${toBn(finalLeft)}</span><span>|</span>` : '';
+      const finalRightDisplay = finalLeft > 0 ? toBn(rightStr) : toBn(product);
+      assemblyEl.innerHTML = `
+        <span>পাশাপাশি বসিয়ে চূড়ান্ত গুণফল:</span>
+        ${leftDisplay}
+        <span class="assembly-part">${finalRightDisplay}</span>
+        <span>=</span>
+        <span class="assembly-part assembly-part--final">${toBn(product)}</span>
+      `;
+    }
+
+    function onCalcInput() {
+      const inputA = document.getElementById('calc-a');
+      const inputB = document.getElementById('calc-b');
+      if (!inputA || !inputB) return;
+      const a = parseInt(inputA.value, 10);
+      const b = parseInt(inputB.value, 10);
+      renderCalculator(a, b);
+    }
+
+    function calculateAndSave() {
+      const inputA = document.getElementById('calc-a');
+      const inputB = document.getElementById('calc-b');
+      if (!inputA || !inputB) return;
+      const a = parseInt(inputA.value, 10);
+      const b = parseInt(inputB.value, 10);
+      renderCalculator(a, b);
+      if (Number.isInteger(a) && a >= 1 && a <= 99 && Number.isInteger(b) && b >= 1 && b <= 99) {
+        appState.calcA = a;
+        appState.calcB = b;
+        persistState();
+      }
+    }
+
+    function loadPreset(a, b) {
+      const inputA = document.getElementById('calc-a');
+      const inputB = document.getElementById('calc-b');
+      if (!inputA || !inputB) return;
+      inputA.value = a;
+      inputB.value = b;
+      appState.calcA = a;
+      appState.calcB = b;
+      renderCalculator(a, b);
+      persistState();
+    }
+
+    function renderMcqList() {
+      const container = document.getElementById('mcq-container');
+      const scoreEl = document.getElementById('mcq-score-text');
+      if (!container || !scoreEl) return;
+
+      let correctCount = 0;
+      let answeredCount = 0;
+      let html = '';
+
+      MCQ_DATA.forEach(function(item) {
+        const chosen = appState.mcqAnswers[String(item.id)];
+        const isAnswered = typeof chosen === 'number';
+        if (isAnswered) {
+          answeredCount += 1;
+          if (chosen === item.answer) correctCount += 1;
+        }
+
+        let optsHtml = '';
+        item.options.forEach(function(opt) {
+          let cls = 'mcq-opt';
+          let badge = '';
+          if (isAnswered) {
+            if (opt === item.answer) {
+              cls += ' is-correct';
+              badge = `<span>সঠিক</span>`;
+            } else if (opt === chosen && opt !== item.answer) {
+              cls += ' is-wrong';
+              badge = `<span>ভুল</span>`;
+            }
+          }
+          optsHtml += `
+            <button type="button" class="${cls}" ${isAnswered ? 'disabled' : ''} onclick="selectMcqOption(${item.id}, ${opt})">
+              <span>${toBn(opt)}</span>
+              ${badge}
+            </button>
+          `;
+        });
+
+        let fbClass = 'mcq-feedback';
+        let fbText = '';
+        if (isAnswered) {
+          fbClass += ' visible';
+          if (chosen === item.answer) {
+            fbClass += ' ok';
+            fbText = `সঠিক উত্তর! ${item.hint}`;
+          } else {
+            fbClass += ' err';
+            fbText = `ভুল উত্তর — সঠিক উত্তর ${toBn(item.answer)}। ${item.hint}`;
+          }
+        }
+
+        html += `
+          <div class="mcq-card">
+            <div class="mcq-q">${item.q}</div>
+            <div class="mcq-options">${optsHtml}</div>
+            <div class="${fbClass}">${fbText}</div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+      scoreEl.textContent = `আপনার সঠিক উত্তর: ${toBn(correctCount)} / ১০ (সমাধান করা হয়েছে: ${toBn(answeredCount)} / ১০)`;
+    }
+
+    function selectMcqOption(qId, optVal) {
+      appState.mcqAnswers[String(qId)] = optVal;
+      renderMcqList();
+      persistState();
+    }
+
+    function resetMcqQuiz(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `নিশ্চিত করতে আবার ক্লিক করুন`;
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.textContent = `আবার অনুশীলন করুন`;
+      appState.mcqAnswers = {};
+      renderMcqList();
+      persistState();
+    }
+
+    function renderPracticeTable() {
+      const tbody = document.getElementById('practice-tbody');
+      const toggleBtn = document.getElementById('toggle-all-ans-btn');
+      if (!tbody) return;
+
+      const filterMap = {
+        'all': 'filter-all',
+        '1-20': 'filter-1',
+        '21-40': 'filter-2',
+        '41-50': 'filter-3'
+      };
+      Object.keys(filterMap).forEach(function(key) {
+        const el = document.getElementById(filterMap[key]);
+        if (el) {
+          if (key === appState.practiceFilter) {
+            el.classList.add('is-active');
+          } else {
+            el.classList.remove('is-active');
+          }
+        }
+      });
+
+      if (toggleBtn) {
+        toggleBtn.textContent = appState.showAllPractice ? `সব উত্তর লুকান` : `সব উত্তর দেখুন`;
+      }
+
+      const filtered = PRACTICE_50.filter(function(row) {
+        const idx = row[0];
+        if (appState.practiceFilter === '1-20') return idx >= 1 && idx <= 20;
+        if (appState.practiceFilter === '21-40') return idx >= 21 && idx <= 40;
+        if (appState.practiceFilter === '41-50') return idx >= 41 && idx <= 50;
+        return true;
+      });
+
+      let rowsHtml = '';
+      filtered.forEach(function(row) {
+        const idx = row[0];
+        const a = row[1];
+        const b = row[2];
+        const ans = row[3];
+        const defA = 100 - a;
+        const defB = 100 - b;
+        const isRevealed = appState.showAllPractice || Boolean(appState.revealedRows[String(idx)]);
+
+        rowsHtml += `
+          <tr>
+            <td>${toBn(idx)}</td>
+            <td><strong>${toBn(a)} × ${toBn(b)}</strong></td>
+            <td>${toBn(defA)} ও ${toBn(defB)}</td>
+            <td class="num-col">
+              <button type="button" class="reveal-btn ${isRevealed ? 'revealed' : ''}" onclick="toggleSinglePracticeRow(${idx})">
+                ${isRevealed ? toBn(ans) : `উত্তর দেখুন`}
+              </button>
+            </td>
+          </tr>
+        `;
+      });
+
+      tbody.innerHTML = rowsHtml;
+    }
+
+    function setPracticeFilter(filterKey) {
+      appState.practiceFilter = filterKey;
+      renderPracticeTable();
+      persistState();
+    }
+
+    function toggleAllPracticeAnswers() {
+      appState.showAllPractice = !appState.showAllPractice;
+      renderPracticeTable();
+      persistState();
+    }
+
+    function toggleSinglePracticeRow(idx) {
+      const key = String(idx);
+      if (appState.showAllPractice) {
+        appState.showAllPractice = false;
+        PRACTICE_50.forEach(function(r) {
+          appState.revealedRows[String(r[0])] = true;
+        });
+        appState.revealedRows[key] = false;
+      } else {
+        appState.revealedRows[key] = !appState.revealedRows[key];
+      }
+      renderPracticeTable();
+      persistState();
+    }
+
+    function copyMainWebsite() {
+      const domainEl = document.getElementById('main-site-domain');
+      const statusEl = document.getElementById('copy-status');
+      if (!domainEl || !statusEl) return;
+      const text = domainEl.textContent.trim();
+
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text).then(function() {
+          statusEl.textContent = `ঠিকানা কপি হয়েছে: ${text}`;
+        }).catch(function() {
+          statusEl.textContent = `ঠিকানা: ${text}`;
+        });
+      } else {
+        statusEl.textContent = `ঠিকানা: ${text}`;
+      }
+    }
+
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            if (typeof saved.calcA === 'number') appState.calcA = saved.calcA;
+            if (typeof saved.calcB === 'number') appState.calcB = saved.calcB;
+            if (saved.mcqAnswers && typeof saved.mcqAnswers === 'object') appState.mcqAnswers = saved.mcqAnswers;
+            if (typeof saved.practiceFilter === 'string') appState.practiceFilter = saved.practiceFilter;
+            if (typeof saved.showAllPractice === 'boolean') appState.showAllPractice = saved.showAllPractice;
+            if (saved.revealedRows && typeof saved.revealedRows === 'object') appState.revealedRows = saved.revealedRows;
+          }
+        }
+      } catch (err) {
+        // Fallback to default state
+      }
+
+      const inputA = document.getElementById('calc-a');
+      const inputB = document.getElementById('calc-b');
+      if (inputA) inputA.value = appState.calcA;
+      if (inputB) inputB.value = appState.calcB;
+
+      renderCalculator(appState.calcA, appState.calcB);
+      renderMcqList();
+      renderPracticeTable();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
